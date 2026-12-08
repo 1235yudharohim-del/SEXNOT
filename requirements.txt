@@ -1,5 +1,5 @@
 python-telegram-bot
 requests
-pyTelegramBotAPI
-Flask
-psutil
+yt-dlp[default]
+Pyrogram
+py-tgcalls
